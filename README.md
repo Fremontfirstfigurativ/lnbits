@@ -1,4 +1,4 @@
-<a href="https://lnbits.com" target="_blank" rel="noopener noreferrer">
+<<a href="https://lnbits.com" target="_blank" rel="noopener noreferrer">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/logos/lnbits-full-inverse.svg">
     <img src="docs/logos/lnbits-full.svg" alt="LNbits" style="width:300px">
